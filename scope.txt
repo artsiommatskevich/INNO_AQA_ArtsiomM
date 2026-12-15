@@ -1,0 +1,3 @@
+The program will output "local" first, as its value is declared inside the checkScope() function as "local" 
+and it does not interfere with the outer code (it does not change global myVar value).
+Then console.log(myVar) request is executed, and prints out myVar, which is equal to "global".

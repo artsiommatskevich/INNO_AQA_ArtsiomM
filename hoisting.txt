@@ -1,0 +1,7 @@
+Var variable can be called before it is declared 
+as long as it is initialized (has been given a value).
+
+As hoisterVar has been already declared as var, calling console.log(hoisterVar) 
+first time will output "undefined", as the value itself hasn't been initialized yet.
+
+Executing consol.log second time will output 10 (the value is already initialized).
