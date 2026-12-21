@@ -6,20 +6,17 @@
 // используя свойство из родительского класса.
 
 class BankAccount {
-    #_balance;
-    constructor(_balance) {
-        this.#_balance = _balance;
-    }
+    _balance = 0;
 }
 
 class SavingsAccount extends BankAccount {
-    constructor(_balance) {
-        super(_balance);
+    constructor(balance) {
+        super();
+        this._balance = balance;
     }
 
     addInterest(rate) {
         this._balance *= (1 + (rate / 100));
-        return this._balance;
     }
 }
 

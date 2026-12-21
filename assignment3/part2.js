@@ -9,13 +9,16 @@
 // Убедитесь, что получить доступ к #customerID напрямую невозможно.
 
 class Customer {
-    #customerID;
-    constructor (customerID, name){
-        this.#customerID = Math.random()*1000000;
+    #customerID = Math.random()*1000000;
+    constructor (name){
         this.name = name;
     }
     
     getCustomerInfo() {
-        return console.log(`Покупатель: ${this.name}, ID: ${this.#customerID}`);
+        return `Покупатель: ${this.name}, ID: ${this.#customerID}`;
     }
 }
+
+const customer1 = new Customer;
+customer1.name = "John Snow";
+console.log(customer1.customerID); // expected console output to be "undefined"

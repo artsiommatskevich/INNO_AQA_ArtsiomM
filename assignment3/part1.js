@@ -14,7 +14,7 @@ class Product {
         this.price = price;
     }
     getPriceWithDiscount(discount) {
-        let promo = 1 - (discount / 100);
+        const promo = 1 - (discount / 100);
         return this.price * promo;
     }
 }

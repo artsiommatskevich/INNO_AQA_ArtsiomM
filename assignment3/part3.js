@@ -10,10 +10,8 @@
 // * В Circle он должен возвращать Math.PI * radius * radius.
 
 class Shape {
-    constructor(){
-    }
     getArea(){
-        console.log(`It's the figure's area`);
+        return `Это площадь фигуры`;
     }
 }
 
@@ -23,6 +21,7 @@ class Shape {
 
 class Rectangle extends Shape {
     constructor(width, height){
+        super();
         this.width = width;
         this.height = height;
     }
@@ -37,6 +36,7 @@ class Rectangle extends Shape {
 
 class Circle extends Shape {
     constructor(radius){
+        super();
         this.radius = radius;
     }
     getArea (){
