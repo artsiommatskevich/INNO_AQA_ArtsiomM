@@ -3,7 +3,7 @@
 // Обработайте этот промис с помощью .then(), чтобы вывести в консоль имя и email пользователя.
 // URL: https://jsonplaceholder.typicode.com/users/5
  
-const url = 'https://jsonplaceholder.typicode.com/users/undefined';
+const url = 'https://jsonplaceholder.typicode.com/users/5';
 
 fetch(url)
         .then((response) => response.json())

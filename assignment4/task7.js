@@ -8,4 +8,3 @@ const myPromise = new Promise ((resolve, reject) => {
 myPromise.catch((result) => {
     console.log(result);
 });
-

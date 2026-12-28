@@ -16,3 +16,4 @@ fetch(url)
         })
         .catch((err) => console.error(err.message))
         .finally(() => console.log('Загрузка завершена'));
+        

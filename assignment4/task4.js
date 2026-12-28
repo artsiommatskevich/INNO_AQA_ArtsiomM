@@ -9,12 +9,14 @@ async function getTodos() {
             throw new Error('Error occured while downloading data')
         }
         let todos = await response.json();
-        return Array.isArray(todos);
+
+        let titles = todos.slice(0, 10).map((todo) => todo.title);
+        console.log(titles);
     }
     catch (err) {
-         console.log(err);
+        console.error(err.message);
+        throw err;
     }
 }
 
-getTodos().then((todos) => console.log(todos.title));
-
+getTodos();
